@@ -1,0 +1,25 @@
+# Dependencias principales
+npm install mysql2 bcryptjs jsonwebtoken
+npm install @types/bcryptjs @types/jsonwebtoken --save-dev
+
+# Dependencias de UI (shadcn/ui)
+npx shadcn@latest init
+npx shadcn@latest add button card input label textarea select badge carousel
+
+# Dependencias adicionales
+npm install lucide-react class-variance-authority clsx tailwind-merge
+npm install @radix-ui/react-slot @radix-ui/react-select
+npm install embla-carousel-react
+
+
+# Instalar dependencias finales
+npm install
+
+# Ejecutar en modo desarrollo
+npm run dev
+
+
+
+
+pip install -r requirements.txt
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
